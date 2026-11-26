@@ -100,6 +100,7 @@ This repository is my **source of truth** for how I give back to the tech commun
 
 | Issue | Date | Title | Link |
 |-------|------|-------|------|
+| #95 | 27 Nov 2026 | A Sandbox Is Only as Safe as the Role You Give It | [Read here](https://everythingabouteksandai.substack.com/p/everything-about-eks-and-ai-infrastructure-825?r=5zrt8y) |
 | #94 | 20 Nov 2026 | A Busy GPU Is Not a Useful GPU | [Read here](https://everythingabouteksandai.substack.com/p/everything-about-eks-and-ai-infrastructure-d52?r=5zrt8y) |
 | #93 | 15 Nov 2026 | Every Agent Needs Its Own Walls | [Read here](https://everythingabouteksandai.substack.com/p/everything-about-eks-and-ai-infrastructure-5b6?r=5zrt8y) |
 | #92 | 08 Nov 2026 | The Work You Don’t See | [Read here](https://everythingabouteksandai.substack.com/p/everything-about-eks-and-ai-infrastructure-50a?r=5zrt8y) |
