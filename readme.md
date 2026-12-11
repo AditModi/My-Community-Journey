@@ -46,7 +46,6 @@ This repository is my **source of truth** for how I give back to the tech commun
 
 | Date          | Event / Org                                        | Activity / Title                                                                                          | Links |
 |--------------|-----------------------------------------------------|-----------------------------------------------------------------------------------------------------------|-------|
-| 30 Nov – 4 Dec 2026 | AWS re:Invent 2026 - Las Vegas (USA) | **Speaker** - Chalk Talk on EKS | [AWS re:Invent 2026](https://aws.amazon.com/events/reinvent/) |
 
 ---
 
@@ -66,6 +65,8 @@ This repository is my **source of truth** for how I give back to the tech commun
 
 | Date          | Event / Org                                        | Activity / Title                                                                                          | Links |
 |--------------|-----------------------------------------------------|-----------------------------------------------------------------------------------------------------------|-------|
+| 2 Dec 2026 | AWS re:Invent 2026 - Las Vegas (USA) | **Meetup Host** - COM206: "How Are You Sandboxing AI Agents on Kubernetes?" - Peer-led community discussion comparing the sandbox options teams are using for AI agents on Kubernetes and EKS | [AWS re:Invent 2026](https://aws.amazon.com/events/reinvent/) |
+| 1 Dec 2026 | AWS re:Invent 2026 - Las Vegas (USA) | **Speaker** - Code Talk COM329: "Sandboxing AI Agents on EKS: Isolation That Scales" (co-presented with Ishan Modi) | [AWS re:Invent 2026](https://aws.amazon.com/events/reinvent/) |
 | 26–29 Oct 2026 |  IBM TechXchange 2026 - Atlanta (USA) | **Speaker** - Securing Clinical AI: watsonx Orchestrate on OpenShift with Vault and Vault Radar | [IBM Event](https://reg.tools.ibm.com/flow/ibm/techxchange26/sessioncatalog/page/sessioncatalog/session/1773931463996001zwhu) | Technology Breakout Session |
 | 26–29 Oct 2026 |  IBM TechXchange 2026 - Atlanta (USA) | **Speaker** - Lights, Camera, Nomad: GPU-Accelerated AI for Media Workloads at Scale | [IBM Event](https://reg.tools.ibm.com/flow/ibm/techxchange26/sessioncatalog/page/sessioncatalog/session/1773931783736001hp8g) | Tech Talk |
 | 26–29 Oct 2026 |  IBM TechXchange 2026 - Atlanta (USA) | **Speaker** - One Malicious PyPI Package. 33,688 AI Deployments. Every Credential Gone | [IBM Event](https://reg.tools.ibm.com/flow/ibm/techxchange26/sessioncatalog/page/sessioncatalog/session/1773931783736001hp8g) | Technology Breakout Session |
@@ -100,6 +101,7 @@ This repository is my **source of truth** for how I give back to the tech commun
 
 | Issue | Date | Title | Link |
 |-------|------|-------|------|
+| #96 | 11 Dec 2026 | The Feature Works. The Catch Is in the Details. | [Read here](https://everythingabouteksandai.substack.com/p/everything-about-eks-and-ai-infrastructure-dd9?r=5zrt8y) |
 | #95 | 27 Nov 2026 | A Sandbox Is Only as Safe as the Role You Give It | [Read here](https://everythingabouteksandai.substack.com/p/everything-about-eks-and-ai-infrastructure-825?r=5zrt8y) |
 | #94 | 20 Nov 2026 | A Busy GPU Is Not a Useful GPU | [Read here](https://everythingabouteksandai.substack.com/p/everything-about-eks-and-ai-infrastructure-d52?r=5zrt8y) |
 | #93 | 15 Nov 2026 | Every Agent Needs Its Own Walls | [Read here](https://everythingabouteksandai.substack.com/p/everything-about-eks-and-ai-infrastructure-5b6?r=5zrt8y) |
