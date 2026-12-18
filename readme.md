@@ -101,6 +101,7 @@ This repository is my **source of truth** for how I give back to the tech commun
 
 | Issue | Date | Title | Link |
 |-------|------|-------|------|
+| #97 | 18 Dec 2026 | The Sandbox Contains It, the Record Explains It | [Read here](https://everythingabouteksandai.substack.com/p/everything-about-eks-and-ai-infrastructure-7cb?r=5zrt8y) |
 | #96 | 11 Dec 2026 | The Feature Works. The Catch Is in the Details. | [Read here](https://everythingabouteksandai.substack.com/p/everything-about-eks-and-ai-infrastructure-dd9?r=5zrt8y) |
 | #95 | 27 Nov 2026 | A Sandbox Is Only as Safe as the Role You Give It | [Read here](https://everythingabouteksandai.substack.com/p/everything-about-eks-and-ai-infrastructure-825?r=5zrt8y) |
 | #94 | 20 Nov 2026 | A Busy GPU Is Not a Useful GPU | [Read here](https://everythingabouteksandai.substack.com/p/everything-about-eks-and-ai-infrastructure-d52?r=5zrt8y) |
